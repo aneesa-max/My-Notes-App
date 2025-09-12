@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api";
+const API_URL = "my-notes-app-beta-one.vercel.app/api";
 let token = localStorage.getItem("token");
 
 // ✅ Show/Hide Sections Helper
@@ -178,4 +178,5 @@ document.getElementById("logoutLink").addEventListener("click", () => {
   token = null;
   alert("Logged out");
   showSection("loginForm");
+
 });
